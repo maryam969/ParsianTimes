@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0B1220;
+  color: #EFE7D6;
+}
+
+::selection {
+  background-color: #C6A15B;
+  color: #0B1220;
+}
+
+/* visible keyboard focus, kept quiet but present */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 1px solid #C6A15B;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.hairline {
+  border-color: #1B2740;
+}
+
+.catalog-number::before {
+  content: "No. ";
+  color: #8A6F3E;
+}
